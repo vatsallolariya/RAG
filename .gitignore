@@ -15,6 +15,7 @@ faiss_store/
 *.index
 metadata.pkl
 *.pkl
+data/
 
 # Secrets
 .env
