@@ -1,0 +1,7 @@
+langchain
+langchain-core
+langchain-community
+sentence-transformers
+faiss-cpu
+pymupdf
+langchain_openai
